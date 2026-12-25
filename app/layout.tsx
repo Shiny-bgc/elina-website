@@ -7,11 +7,11 @@ import { siteUrl } from "../lib/site-url";
 
 export const metadata: Metadata = {
   metadataBase: siteUrl() ? new URL(siteUrl()!) : undefined,
-  title: { default: "Commercial & Residential Kitchen Equipment | ELINA", template: "%s | ELINA" },
-  description: "ELINA is a Bengaluru manufacturer of premium commercial and residential kitchen equipment since 2018. Explore custom fabrication, kitchen design and bar equipment.",
+  title: { default: "Global Commercial Kitchen & Hospitality Solutions Manufacturer | ELINA", template: "%s | ELINA" },
+  description: "ELINA is a Bengaluru-based manufacturer of commercial kitchen equipment and hospitality solutions. Explore custom stainless-steel fabrication, equipment integration and kitchen design for projects in India and beyond.",
   openGraph: {
-    title: "ELINA | Premium Kitchen & Bar Equipment",
-    description: "Commercial and residential kitchen equipment, manufacturing and design from ELINA, Bengaluru.",
+    title: "ELINA | Global Commercial Kitchen & Hospitality Solutions Manufacturer",
+    description: "Commercial kitchen and hospitality solutions from ELINA, Bengaluru: custom manufacturing, equipment integration and coordinated project design.",
     type: "website",
   },
 };
