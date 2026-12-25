@@ -132,6 +132,8 @@ h3 { line-height: 1.2; }
 .enquiry-form input, .enquiry-form textarea { width: 100%; background: white; color: var(--ink); border: 1px solid #b8c8d3; border-radius: 3px; padding: 12px; }
 .enquiry-form textarea { resize: vertical; }
 .enquiry-form .button { justify-self: start; }
+.enquiry-form .button:disabled { opacity: .65; cursor: wait; }
+.form-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .draft-notice { color: var(--muted); font-size: 14px; line-height: 1.5; }
 .draft-notice a { color: var(--blue); text-decoration: underline; }
 .draft-notice small { display: block; }
