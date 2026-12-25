@@ -60,6 +60,13 @@ export default function Home() {
       <div className="tableware-bar"><div><p className="eyebrow">HOSPITALITY TABLEWARE</p><h3>Crockery, Cutlery & Glassware</h3></div><Link href="/solutions/tableware" className="text-link">Explore tableware <Arrow /></Link></div>
     </section>
     <section className="design-section" id="design"><Visual name="commercial" alt="Illustrative commercial kitchen preparation area"/><div className="design-copy"><p className="eyebrow light">03 / DESIGN & ENGINEERING</p><h2>From kitchen planning to project-ready solutions.</h2><p>Coordinate workflow, equipment placement and MEP requirements from concept through project planning.</p><Link href="/solutions/kitchen-design" className="button">Explore design & MEP <Arrow /></Link></div></section>
+    <section className="section wrap service-section" id="services">
+      <div className="section-top"><div><p className="eyebrow">04 / SERVICE DEPARTMENT</p><h2>Installation and ongoing care.</h2></div><p>Get support for bringing your kitchen equipment into service and keeping it maintained.</p></div>
+      <div className="service-cards">
+        <article className="service-card"><span className="card-index">01 / INSTALLATION</span><h3>Equipment installation</h3><p>Installation support for commercial kitchen equipment, coordinated with your site layout and project requirements.</p><Link href="/contact?service=installation" className="text-link">Enquire about installation <Arrow /></Link></article>
+        <article className="service-card"><span className="card-index">02 / 1 YEAR AMC</span><h3>Annual Maintenance Contract</h3><p>Ask our service department about a one-year AMC for your kitchen equipment and the maintenance coverage for your project.</p><Link href="/contact?service=annual-maintenance" className="text-link">Enquire about 1 year AMC <Arrow /></Link></article>
+      </div>
+    </section>
     <section className="section section-tint" id="sectors"><div className="wrap">
       <div className="section-top"><div><p className="eyebrow">APPLICATIONS</p><h2>Commercial & residential kitchens</h2></div><p>Kitchen and hospitality solutions shaped around the workflow, service model and space of each project.</p></div>
       <div className="sector-list">{sectors.map((s, i) => <Link href={"/solutions/" + s.slug} key={s.slug}><span className="card-index">0{i + 1}</span><h3>{s.title}</h3><p>{s.summary}</p><Arrow /></Link>)}</div>

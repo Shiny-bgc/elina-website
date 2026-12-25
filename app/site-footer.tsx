@@ -17,7 +17,7 @@ export default function SiteFooter() {
   return <footer className="site-footer">
     <div className="wrap footer-main">
       <div><Link href="/" className="footer-logo-tile" aria-label="ELINA home"><Image src="/images/elina-logo.png" alt="ELINA Commercial Kitchen & Bar Equipment" width={100} height={91} className="brand-logo" /></Link></div>
-      <div className="footer-links"><Link href="/#manufacturing">Manufacturing</Link><Link href="/#equipment">Equipment</Link><Link href="/#design">Design & MEP</Link><Link href="/contact">Contact</Link></div>
+      <div className="footer-links"><Link href="/#manufacturing">Manufacturing</Link><Link href="/#equipment">Equipment</Link><Link href="/#design">Design & MEP</Link><Link href="/#services">Services</Link><Link href="/contact">Contact</Link></div>
     </div>
     <div className="wrap footer-contact">
       <div><h3>Our location</h3><address>{company.address.map(line => <span key={line}>{line}</span>)}</address><a className="map-link" href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`} target="_blank" rel="noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a></div>

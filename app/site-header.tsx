@@ -6,7 +6,7 @@ import ThemeSwitcher from "./theme-switcher";
 
 const links = [
   ["About", "/#about"], ["Manufacturing", "/#manufacturing"],
-  ["Equipment", "/#equipment"], ["Design & MEP", "/#design"], ["Sectors", "/#sectors"],
+  ["Equipment", "/#equipment"], ["Design & MEP", "/#design"], ["Services", "/#services"], ["Sectors", "/#sectors"],
 ];
 
 export function Brand() {
