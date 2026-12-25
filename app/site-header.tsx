@@ -2,6 +2,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useRef } from "react";
+import ThemeSwitcher from "./theme-switcher";
 
 const links = [
   ["About", "/#about"], ["Manufacturing", "/#manufacturing"],
@@ -23,7 +24,7 @@ export default function SiteHeader() {
       <nav className="desktop-nav" aria-label="Main navigation">
         {links.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}
       </nav>
-      <Link className="button header-cta" href="/contact">Request a quote <span aria-hidden="true">↗</span></Link>
+      <div className="header-actions"><ThemeSwitcher /><Link className="button header-cta" href="/contact">Request a quote <span aria-hidden="true">↗</span></Link></div>
       <details className="mobile-nav" ref={menu}>
         <summary>Menu <span aria-hidden="true">☰</span></summary>
         <nav aria-label="Mobile navigation">{links.map(([label, href]) => <Link onClick={closeMenu} key={href} href={href}>{label}</Link>)}<Link onClick={closeMenu} href="/contact">Enquire now</Link></nav>

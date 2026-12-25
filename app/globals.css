@@ -204,3 +204,95 @@ address span { display: block; }
   .story-section > .visual { min-height: 260px; }
   .story-copy { padding: 48px 5%; }
 }
+
+/* Visitor-selectable ELINA themes */
+.header-actions { display: flex; align-items: center; gap: 12px; }
+.theme-picker { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.theme-picker select { max-width: 118px; border: 1px solid var(--line); border-radius: 3px; padding: 10px 24px 10px 9px; background: var(--page, #fff); color: var(--ink); }
+@media (max-width: 1000px) {
+  .header-actions { gap: 8px; }
+  .theme-picker-label { display: none; }
+  .theme-picker select { max-width: 102px; }
+}
+@media (max-width: 380px) {
+  .theme-picker select { max-width: 88px; }
+}
+
+body[data-theme="light"] { color-scheme: light; }
+body[data-theme="steel"] {
+  color-scheme: dark;
+  --navy: #1d2b35;
+  --deep: #0b141b;
+  --blue: #42a9dc;
+  --sky: #a8ddf7;
+  --ink: #edf3f6;
+  --muted: #b3c1ca;
+  --line: #394852;
+  --tint: #18232b;
+  --page: #111a20;
+  background: var(--page);
+  color: var(--ink);
+}
+body[data-theme="steel"] .site-header,
+body[data-theme="steel"] .pillar-band,
+body[data-theme="steel"] .solution-card,
+body[data-theme="steel"] .mobile-nav nav { background: var(--page); }
+body[data-theme="steel"] .tableware-bar { background: var(--tint); }
+body[data-theme="steel"] .hero-shade { opacity: .92; }
+body[data-theme="steel"] .enquiry-form input,
+body[data-theme="steel"] .enquiry-form textarea { background: #15212a; color: var(--ink); border-color: var(--line); }
+
+body[data-theme="wireframe"] {
+  color-scheme: dark;
+  --navy: #0b3156;
+  --deep: #08223c;
+  --blue: #83d6ff;
+  --sky: #c7eeff;
+  --ink: #e4f4ff;
+  --muted: #b5d4e8;
+  --line: #5c9cc6;
+  --tint: rgba(13, 58, 96, .48);
+  --page: #082846;
+  color: var(--ink);
+  background-color: var(--page);
+  background-image:
+    linear-gradient(rgba(125, 199, 239, .12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(125, 199, 239, .12) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-attachment: fixed;
+}
+body[data-theme="wireframe"] .site-header,
+body[data-theme="wireframe"] .pillar-band,
+body[data-theme="wireframe"] .section-tint,
+body[data-theme="wireframe"] .story-section,
+body[data-theme="wireframe"] .design-section,
+body[data-theme="wireframe"] .contact-banner,
+body[data-theme="wireframe"] .tableware-bar,
+body[data-theme="wireframe"] .solution-card,
+body[data-theme="wireframe"] .mobile-nav nav { background: transparent; }
+body[data-theme="wireframe"] .site-header,
+body[data-theme="wireframe"] .pillar-band,
+body[data-theme="wireframe"] .story-section,
+body[data-theme="wireframe"] .design-section,
+body[data-theme="wireframe"] .contact-banner { border-color: var(--line); border-style: dashed; }
+body[data-theme="wireframe"] .hero { background: transparent; border-bottom: 1px dashed var(--line); }
+body[data-theme="wireframe"] .hero-image img,
+body[data-theme="wireframe"] .story-section > .visual img,
+body[data-theme="wireframe"] .design-section > .visual img,
+body[data-theme="wireframe"] .solution-card .visual img { opacity: 0; }
+body[data-theme="wireframe"] .hero-shade { background: transparent; }
+body[data-theme="wireframe"] .visual {
+  background-color: rgba(15, 66, 105, .25);
+  background-image:
+    linear-gradient(rgba(125, 199, 239, .16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(125, 199, 239, .16) 1px, transparent 1px);
+  background-size: 18px 18px;
+  border: 1px dashed var(--line);
+}
+body[data-theme="wireframe"] .solution-card { border: 1px dashed var(--line); border-radius: 0; box-shadow: none; }
+body[data-theme="wireframe"] .solution-card:hover { transform: none; box-shadow: none; background: rgba(17, 76, 119, .35); }
+body[data-theme="wireframe"] .tableware-bar { border-style: dashed; }
+body[data-theme="wireframe"] .sector-list a { border-bottom-style: dashed; }
+body[data-theme="wireframe"] .theme-picker select { background: #0b3156; color: var(--ink); }
+body[data-theme="wireframe"] .enquiry-form input,
+body[data-theme="wireframe"] .enquiry-form textarea { background: rgba(8, 40, 70, .7); color: var(--ink); border-color: var(--line); }
