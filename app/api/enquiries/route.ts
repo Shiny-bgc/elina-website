@@ -1,7 +1,5 @@
 import { NextResponse } from "next/server";
 
-export const runtime = "nodejs";
-
 type Enquiry = {
   name?: unknown;
   email?: unknown;
