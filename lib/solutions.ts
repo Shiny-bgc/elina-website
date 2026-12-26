@@ -31,5 +31,4 @@ export const solutions: Solution[] = [
   { slug: "hospitality", category: "Sectors", title: "Hotels", summary: "Kitchen solutions for hotels and resorts, including production, banquet and guest-facing food service.", image: "counter", points: ["Production kitchens", "Service areas", "Multiple food outlets"] },
   { slug: "corporate", category: "Sectors", title: "Corporate Kitchens", summary: "Plan efficient food service spaces for workplace dining.", image: "commercial", points: ["Staff dining", "Food preparation", "Service counters"] },
   { slug: "institutional", category: "Sectors", title: "Institutional Kitchens", summary: "Equipment and planning for institutional food service environments.", image: "canopy", points: ["Bulk preparation", "Workflow planning", "Equipment coordination"] },
-  { slug: "residential", category: "Sectors", title: "Residential Kitchens", summary: "Explore premium kitchen equipment for residential spaces.", image: "kitchen", points: ["Space planning", "Equipment selection", "Finishes and dimensions"] },
 ];

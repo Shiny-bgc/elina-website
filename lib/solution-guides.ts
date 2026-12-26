@@ -22,5 +22,4 @@ export const guides: Record<string, { title: string; detail: string }> = {
   "hospitality": { title: "Hotel & Resort Kitchen Equipment", detail: "Hotels and resorts may need to coordinate multiple outlets, banquet production and service areas. Outline your outlet types and expected service requirements when planning equipment." },
   "corporate": { title: "Corporate Kitchen Equipment", detail: "Workplace dining plans depend on meal volumes, service hours and the space available. Share these details to discuss preparation, cooking and service equipment." },
   "institutional": { title: "Institutional Kitchen Equipment", detail: "Institutional food service planning starts with meal volumes, menus and workflow. Provide the facility type and operating requirements to guide equipment selection." },
-  "residential": { title: "Premium Residential Kitchen Equipment", detail: "For a residential kitchen, consider the room layout, cooking habits, appliance dimensions and preferred finishes. Share your plans to discuss equipment for the available space." },
 };
