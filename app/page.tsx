@@ -55,7 +55,7 @@ export default function Home() {
       </Link>)}</div>
     </div></section>
     <section className="section wrap" id="equipment">
-      <div className="section-top"><div><p className="eyebrow">02 / EQUIPMENT PORTFOLIO</p><h2>Commercial kitchen equipment</h2></div><p>Coordinate custom-built equipment with selected cooking, preparation, refrigeration, dishwashing and bar systems.</p></div>
+      <div className="section-top"><div><p className="eyebrow">02 / EQUIPMENT PORTFOLIO</p><h2>Commercial kitchen equipment</h2></div><p>Browse core equipment categories, then coordinate the right specifications with your kitchen layout and project requirements.</p></div>
       <div className="card-grid four">{equipment.map(s => <Link className="solution-card" href={"/solutions/" + s.slug} key={s.slug}><Visual name={s.image} alt={"Illustrative image for " + s.title}/><div className="card-body"><span className="card-index">EQUIPMENT</span><h3>{s.title}</h3><p>{s.summary}</p><span className="card-link">Explore <Arrow /></span></div></Link>)}</div>
       <div className="tableware-bar"><div><p className="eyebrow">HOSPITALITY TABLEWARE</p><h3>Crockery, Cutlery & Glassware</h3></div><Link href="/solutions/tableware" className="text-link">Explore tableware <Arrow /></Link></div>
     </section>
@@ -68,7 +68,7 @@ export default function Home() {
       </div>
     </section>
     <section className="section section-tint" id="sectors"><div className="wrap">
-      <div className="section-top"><div><p className="eyebrow">APPLICATIONS</p><h2>Commercial & residential kitchens</h2></div><p>Kitchen and hospitality solutions shaped around the workflow, service model and space of each project.</p></div>
+      <div className="section-top"><div><p className="eyebrow">APPLICATIONS</p><h2>Solutions for hospitality businesses</h2></div><p>Kitchen solutions shaped around the workflow, service model and space of each restaurant, chain or hotel.</p></div>
       <div className="sector-list">{sectors.map((s, i) => <Link href={"/solutions/" + s.slug} key={s.slug}><span className="card-index">0{i + 1}</span><h3>{s.title}</h3><p>{s.summary}</p><Arrow /></Link>)}</div>
     </div></section>
     <section className="contact-banner"><div className="wrap"><div><p className="eyebrow light">START A CONVERSATION</p><h2>Planning a hospitality or commercial kitchen project?</h2></div><Link className="button" href="/contact">Request a quote <Arrow /></Link></div></section>
