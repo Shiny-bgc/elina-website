@@ -4,6 +4,10 @@ import SiteHeader from "./site-header";
 import SiteFooter from "./site-footer";
 import "./globals.css";
 import { siteUrl } from "../lib/site-url";
+import { Poppins, Rajdhani } from "next/font/google";
+
+const rajdhani = Rajdhani({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-rajdhani", display: "swap" });
+const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-poppins", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: siteUrl() ? new URL(siteUrl()!) : undefined,
@@ -17,5 +21,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
-  return <html lang="en"><body><SiteHeader />{children}<SiteFooter /></body></html>;
+  return <html lang="en"><body className={`${rajdhani.variable} ${poppins.variable}`}><SiteHeader />{children}<SiteFooter /></body></html>;
 }
